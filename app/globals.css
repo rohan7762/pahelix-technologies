@@ -3,3 +3,125 @@
 @media(max-width:900px){.header{padding:0 28px}.header nav{gap:20px}.hero{padding-left:6%;padding-right:6%;grid-template-columns:1fr 1fr}.art{transform:scale(.85) translateX(4%)}.hero h1{font-size:clamp(54px,7vw,76px)}.intro,.services,.principles{padding-left:6%;padding-right:6%}.principles{grid-template-columns:100px 1fr}.orbitWord{display:none}}
 @media(max-width:680px){.announcement{font-size:8px}.header{height:72px;padding:0 20px}.header nav{display:none}.navcta{font-size:10px;padding:10px}.mark{width:34px;height:34px}.brand strong{font-size:15px}.hero{display:flex;flex-direction:column;align-items:stretch;padding:75px 23px 80px;min-height:0}.heroCopy{padding-bottom:0}.hero h1{font-size:clamp(53px,13vw,75px)}.heroCopy>p{font-size:14px}.actions{gap:18px;flex-wrap:wrap}.button{padding:14px 15px}.plain{font-size:11px}.footnote{margin-top:43px;font-size:7px}.art{height:330px;transform:scale(.78);margin:-5px -35px}.o1{width:360px}.o2{width:340px;height:280px}.o3{width:410px;height:330px}.float.top{right:2%}.float.bottom{left:2%}.heroBottom{left:23px;right:23px;height:58px;gap:12px}.heroBottom span:first-child{font-size:7px}.heroBottom span:nth-child(2){font-size:10px;text-align:right}.heroBottom a{display:none}.intro,.services,.approach,.principles{padding:78px 23px}.introGrid{grid-template-columns:1fr;gap:22px;padding-top:28px}.intro h2,.sectionHead h2,.approach h2,.principles h2{font-size:39px}.introGrid p,.sectionHead>p,.approachHead>p,.principles p{font-size:13px}.sectionHead,.approachHead{display:block}.sectionHead>p,.approachHead>p{margin-top:20px}.services{padding-top:55px;padding-bottom:85px}.serviceList{margin-top:34px}.service{grid-template-columns:34px 1fr 20px;gap:10px;padding:27px 0}.service h3{font-size:20px}.service p{font-size:12px}.pills{gap:6px}.pills span{font-size:9px;padding:6px 7px}.approach{padding:78px 23px}.steps{grid-template-columns:1fr 1fr;gap:35px 20px;margin-top:45px}.steps h3{margin-top:18px}.principles{grid-template-columns:1fr;gap:27px}.principleMark{width:76px;height:76px}.principleMark .mark{width:45px;height:45px}.contact{padding:83px 22px 88px}.contact h2{font-size:48px}.contact>p{font-size:13px}.contact .button{font-size:11px}.footer{padding:26px 22px;flex-wrap:wrap}.footer>i{display:none}.footer>div{gap:7px}.footer>div small{font-size:8px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{transition:none!important}}
+
+
+/* =====================================
+   PAHELIX PROJECT INQUIRY FORM
+===================================== */
+
+.inquiryForm {
+  position: relative;
+  max-width: 720px;
+  margin: 38px auto 0;
+  text-align: left;
+}
+
+.formGrid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 22px;
+}
+
+.inquiryForm label {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  color: #bdc9d8;
+  font-size: 11px;
+  letter-spacing: 1px;
+}
+
+.inquiryForm input,
+.inquiryForm select,
+.inquiryForm textarea {
+  width: 100%;
+  padding: 15px;
+  color: #f2f6fc;
+  background: #080f1c;
+  border: 1px solid rgba(160,184,213,.22);
+  border-radius: 3px;
+  font: 13px var(--body);
+  outline: none;
+  box-sizing: border-box;
+  transition: border-color .2s ease, box-shadow .2s ease;
+}
+
+.inquiryForm input:focus,
+.inquiryForm select:focus,
+.inquiryForm textarea:focus {
+  border-color: #37D8E8;
+  box-shadow: 0 0 0 2px rgba(55,216,232,.08);
+}
+
+.inquiryForm select option {
+  background: #080f1c;
+  color: #f2f6fc;
+}
+
+.inquiryForm textarea {
+  resize: vertical;
+  min-height: 130px;
+}
+
+.inquiryForm input::placeholder,
+.inquiryForm textarea::placeholder {
+  color: #74849a;
+}
+
+.fullField {
+  grid-column: 1 / -1;
+}
+
+.formButton {
+  margin-top: 25px;
+  border: 0;
+  cursor: pointer;
+}
+
+.formButton:hover {
+  transform: translateY(-2px);
+}
+
+.inquiryForm > small {
+  display: block;
+  margin-top: 20px;
+  color: #8295ad;
+  font: 9px var(--mono);
+  line-height: 1.8;
+  text-align: center;
+}
+
+.inquiryForm .honeypot {
+  position: absolute;
+  left: -10000px;
+  width: 1px;
+  height: 1px;
+  opacity: 0;
+}
+
+/* MOBILE RESPONSIVENESS */
+
+@media (max-width: 600px) {
+  .formGrid {
+    grid-template-columns: 1fr;
+    gap: 18px;
+  }
+
+  .fullField {
+    grid-column: auto;
+  }
+
+  .inquiryForm {
+    margin-top: 28px;
+  }
+
+  .inquiryForm input,
+  .inquiryForm select,
+  .inquiryForm textarea {
+    font-size: 16px;
+  }
+
+  .formButton {
+    width: 100%;
+  }
+}
